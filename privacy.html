@@ -3,39 +3,44 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Privacy policy · Timetable Sync for ManageBac</title>
-<meta name="description" content="What Timetable Sync for ManageBac reads, stores and sends.">
+<title>Privacy policy · Omni Tools for ManageBac</title>
+<meta name="description" content="What Omni Tools for ManageBac reads, stores and sends.">
 <link rel="icon" href="logo.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;700&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;700&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="style.css">
 </head>
 <body>
 <div class="bar"></div>
 <header>
-  <a class="brand" href="./"><img src="logo.png" alt="">Timetable Sync for ManageBac</a>
+  <a class="brand" href="./"><img src="logo.png" alt="">Omni Tools for ManageBac</a>
   <nav><a href="./">Home</a><a href="privacy.html">Privacy</a><a href="it.html">For school IT teams</a></nav>
 </header>
 <main>
 <h1>Privacy policy</h1>
-<p>Last updated: 10 November 2026</p>
-<p>Timetable Sync for ManageBac ("the extension") is a Chrome extension that copies your class timetable from ManageBac into your Google Calendar. It is made by an independent developer (contact: <a href="mailto:hello@qurious.im">hello@qurious.im</a>). This policy explains, in plain language, what it does with your information.</p>
+<p>Last updated: [go-live date]</p>
+<p>Omni Tools for ManageBac ("the extension", formerly Timetable Sync for ManageBac) is a Chrome extension with a toolbox for ManageBac. It copies your class timetable from ManageBac into your Google Calendar, and helps teachers enter term grades, comments and reflections into ManageBac. It is made by an independent developer (contact: <a href="mailto:hello@qurious.im">hello@qurious.im</a>). This policy explains, in plain language, what it does with your information.</p>
 
-<div class="panel"><strong>In short:</strong> the extension runs entirely on your computer. It has no server. The developer never receives your timetable, your calendar or your Google account details. Your timetable goes from ManageBac to your own Google Calendar and nowhere else.</div>
+<div class="panel"><strong>In short:</strong> the extension runs entirely on your computer. It has no server. The developer never receives your timetable, your calendar, your Google account details, or any student names, grades or comments. Your timetable goes from ManageBac to your own Google Calendar, and grades and comments a teacher enters go into their school's ManageBac, and nowhere else.</div>
 
 <h2>What the extension reads</h2>
 <ul>
-  <li><strong>Your ManageBac timetable.</strong> When you click <em>Sync to Google Calendar</em> or <em>Download .ics</em> on a ManageBac page, the extension reads your timetable from ManageBac, week by week, using the ManageBac session you are already signed in to. It reads class names, dates, times, periods, rooms and, on student timetables, teacher names. It does not read any other part of ManageBac, such as grades, messages or files.</li>
+  <li><strong>Your ManageBac timetable.</strong> When you click <em>Sync to Google Calendar</em> or <em>Download .ics</em> on a ManageBac page, the extension reads your timetable from ManageBac, week by week, using the ManageBac session you are already signed in to. It reads class names, dates, times, periods, rooms and, on student timetables, teacher names. The timetable sync does not read any other part of ManageBac.</li>
+  <li><strong>ManageBac pages a teacher uses the tools on.</strong> When a teacher opens a tool, the extension reads what it needs from that teacher's ManageBac: the class list in ManageBac's menu, and on a class's Term Grades page or the Reflections page, the students' names and the existing scores, comments or reflections (to show them before anything is replaced). It reads only pages the teacher can already open.</li>
+  <li><strong>Text and files a teacher gives it.</strong> Comments and scores a teacher pastes or drops in (a spreadsheet, CSV, Word file or text) are read on the teacher's computer. If a teacher pastes a <strong>Google Docs or Sheets link</strong>, the extension asks once for permission to open docs.google.com, then downloads only that one document, with the teacher's own Google sign-in, to read it. It never opens any other Google file.</li>
   <li><strong>Your Google Calendar, only what it needs.</strong> With your permission, the extension looks up your main calendar's name and time zone (to show which account is connected) and the events <em>it created itself</em> (each is marked with a hidden tag). It does not read your other events.</li>
 </ul>
 
 <h2>What the extension writes</h2>
-<p>Only class events in your own main Google Calendar: it adds your classes, updates them when ManageBac changes, and removes them when a class is cancelled or you click <em>Remove all</em>. It never changes or deletes events it did not create, never invites anyone, and adds no reminders.</p>
+<p><strong>In ManageBac</strong> (teachers, only when they press save): the comments, scores and reflections they checked in the preview, into their students' boxes on ManageBac, one student at a time, exactly as if the teacher had typed them.</p>
+<p><strong>In Google Calendar:</strong> only class events in your own main Google Calendar: it adds your classes, updates them when ManageBac changes, and removes them when a class is cancelled or you click <em>Remove all</em>. It never changes or deletes events it did not create, never invites anyone, and adds no reminders.</p>
 
 <h2>What is stored, and where</h2>
 <ul>
-  <li><strong>On your computer only</strong> (Chrome's extension storage): your settings (words to skip, event colour, time zone, end of the school year), the progress of a sync so it can carry on if interrupted, and the calendar IDs of the classes added by the latest sync so <em>Undo</em> works.</li>
+  <li><strong>On your computer only</strong> (Chrome's extension storage): your settings (words to skip, event colour, time zone, end of the school year), the progress of a sync so it can carry on if interrupted, and the calendar IDs of the classes added by the latest sync so <em>Undo</em> works, and your school's ManageBac address (so the toolbar button can open it).</li>
+  <li><strong>On your computer, in ManageBac's part of Chrome's storage:</strong> three small notes the toolbox needs: the date its weekly hello last played, the times of its recent ManageBac requests (so it stays within ManageBac's speed limit), and which term ManageBac marks as current with the day that changed (so it can open the term that just ended for two weeks). No names, grades or comments are stored.</li>
+  <li><strong>Pasted comments and imported files</strong> are kept only in the open window and are gone when it closes.</li>
   <li><strong>Your Google sign-in</strong> is handled by Chrome itself. The extension never sees or stores your password and does not save the sign-in pass.</li>
   <li><strong>Your classes</strong> are stored in your Google Calendar, under your Google account, like any other event.</li>
 </ul>
@@ -43,17 +48,18 @@
 <h2>What leaves your computer</h2>
 <ul>
   <li><strong>Requests to Google Calendar</strong>, sent directly from your computer to Google, to add, update or remove your class events.</li>
-  <li><strong>Requests to ManageBac</strong>, to read your timetable weeks (the same as opening those pages yourself).</li>
-  <li><strong>Bug reports, only if you send one.</strong> If you click <em>Report a problem</em> and press Send, the extension sends the developer your comment, the category you chose and technical details you can see before sending: extension and Chrome version, the address of the ManageBac page (which includes your school's ManageBac address), how the page was laid out (counts of rows and columns), time zones and language. It does not include your name, email, classes or a copy of the page. Reports are received through a Google Form owned by the developer and are used only to fix problems.</li>
+  <li><strong>Requests to ManageBac</strong>, to read your timetable weeks and, for teachers using the tools, to read and save the pages described above (the same as opening and saving those pages yourself).</li>
+  <li><strong>Requests to Google Docs</strong>, only when a teacher pastes a Google link, to download that one document.</li>
+  <li><strong>Bug reports, only if you send one.</strong> If you click <em>Report a problem</em> and press Send, the extension sends the developer your comment, the category you chose and technical details you can see before sending: extension and Chrome version, the address of the ManageBac page (which includes your school's ManageBac address), how the page was laid out (counts of rows and columns), time zones and language. It does not include your name, email, classes, students, grades, comments or a copy of the page. Reports are received through a Google Form owned by the developer and are used only to fix problems.</li>
 </ul>
 <p>Nothing else is sent anywhere. There is no tracking, no analytics, no advertising, and nothing is sold or shared.</p>
 
 <h2>Google user data</h2>
 <p>The extension asks Google for one permission: <strong>See, create, change, and delete events on Google calendars you own</strong> (<code>calendar.events.owned</code>). It cannot see calendars other people share with you. It uses it only to add, update and remove the class events described above in your main calendar, at your request. Google data is used only to provide this feature, is never sent to the developer or anyone else, is not used for advertising, and no human reads it.</p>
-<p>Timetable Sync for ManageBac's use and transfer of information received from Google APIs will adhere to the <a href="https://developers.google.com/terms/api-services-user-data-policy">Google API Services User Data Policy</a>, including the Limited Use requirements.</p>
+<p>Omni Tools for ManageBac's use and transfer of information received from Google APIs will adhere to the <a href="https://developers.google.com/terms/api-services-user-data-policy">Google API Services User Data Policy</a>, including the Limited Use requirements.</p>
 
 <h2>Students</h2>
-<p>The extension is used by students and teachers at schools. The developer does not collect personal information from anyone, including students. A school's Google Workspace administrator decides whether its users may connect the extension to Google (see <a href="it.html">For school IT teams</a>).</p>
+<p>The extension is used by students and teachers at schools. The developer does not collect personal information from anyone, including students. Student names, grades and comments that teachers handle with the tools stay between the teacher's computer and their school's ManageBac. A school's Google Workspace administrator decides whether its users may connect the extension to Google (see <a href="it.html">For school IT teams</a>).</p>
 
 <h2>Removing your data</h2>
 <ul>
@@ -67,7 +73,7 @@
 <p>If this policy changes, the new version will be posted on this page with a new date.</p>
 </main>
 <footer>
-  Timetable Sync for ManageBac is an independent extension. It is not made by, endorsed by or connected with Faria Education Group (ManageBac) or Google.
+  Omni Tools for ManageBac (formerly Timetable Sync for ManageBac) is an independent extension. It is not made by, endorsed by or connected with Faria Education Group (ManageBac) or Google.
   Contact: <a href="mailto:hello@qurious.im">hello@qurious.im</a> · <a href="privacy.html">Privacy policy</a> · <a href="it.html">For school IT teams</a>
 </footer>
 </body>
